@@ -8,58 +8,58 @@
 #   - all
 registries:
 - type: standard
-  ref: v4.561.0 # renovate: depName=aquaproj/aqua-registry
+  ref: v4.575.0 # renovate: depName=aquaproj/aqua-registry
 packages:
-- name: x-motemen/ghq@v1.10.1
+- name: x-motemen/ghq@v1.11.2
 - name: peco/peco@v0.6.0
 - name: GoogleCloudPlatform/terraformer@0.8.30
-- name: noborus/ov@v0.54.0
+- name: noborus/ov@v0.55.0
 - name: noborus/trdsql@v1.2.3
 - name: noborus/xlsxsql@v0.5.3
-- name: direnv/direnv@v2.37.1
+- name: direnv/direnv@v2.38.2
 #- name: kellyjonbrazil/jc@v1.25.6  # brew での install に移行
-- name: gohugoio/hugo@v0.166.0
-- name: mikefarah/yq@v4.53.6
+- name: gohugoio/hugo@v0.168.0
+- name: mikefarah/yq@v4.54.1
 - name: google/jsonnet@v0.20.0
-- name: CircleCI-Public/circleci-cli@v1.0.50068
+- name: CircleCI-Public/circleci-cli@v1.7.0
 - name: tfutils/tfenv@v3.2.2
 - name: terraform-linters/tflint@v0.64.0
 - name: aquasecurity/tfsec@v1.28.14
-- name: aquasecurity/trivy@v0.74.0
-- name: kayac/ecspresso@v2.8.6
-- name: fujiwara/lambroll@v1.5.3
+- name: aquasecurity/trivy@v0.76.0
+- name: kayac/ecspresso@v2.8.7
+- name: fujiwara/lambroll@v1.5.4
 - name: fujiwara/ecsta@v0.8.2
 - name: fujiwara/tfstate-lookup@v1.12.1
 - name: fujiwara/cfft@v0.8.2
 - name: fujiwara/maprobe@v0.10.4
-- name: Songmu/ecschedule@v0.20.0
+- name: Songmu/ecschedule@v0.21.1
 - name: knqyf263/utern@v0.1.6
 #- name: hashicorp/vault@v2.0.1
 #- name: TomWright/dasel@v3.11.0  # brew での install に移行
 - name: nektos/act@v0.2.89
-- name: cli/cli@v2.100.0 # gh
+- name: cli/cli@v2.102.0 # gh
 #- name: volta-cli/volta@v2.0.2
 - name: getsops/sops@v3.13.3
 - name: suzuki-shunsuke/tfcmt@v4.14.19
 - name: suzuki-shunsuke/ghalint@v1.5.6
 - name: suzuki-shunsuke/pinact@v5.0.0
-- name: suzuki-shunsuke/ghtkn@v0.4.0
-- name: oven-sh/bun@bun-v1.4.2
-- name: k1LoW/runn@v1.10.0
-- name: stateful/runme@v3.17.5
+- name: suzuki-shunsuke/ghtkn@v0.4.1
+- name: oven-sh/bun@bun-v1.4.3
+- name: k1LoW/runn@v1.11.1
+- name: stateful/runme@v3.17.6
 #- name: playwright-community/playwright-go@v0.5700.1
-- name: pulumi/pulumi@v3.262.0
+- name: pulumi/pulumi@v3.270.0
 - name: tofuutils/tenv@v4.15.1
 - name: sigstore/cosign@v3.1.3
 - name: terramate-io/terramate@v0.17.3
-- name: gruntwork-io/terragrunt@v1.1.4
+- name: gruntwork-io/terragrunt@v1.1.6
 - name: tgenv/tgenv@v1.3.0
 - name: stern/stern@v1.34.0
 - name: 1password/cli@v2.30.3
-- name: aws/aws-cli@2.36.44
-- name: aws/session-manager-plugin@1.2.835.0
+- name: aws/aws-cli@2.38.1
+- name: aws/session-manager-plugin@1.2.896.0
 - name: Versent/saml2aws@v2.36.19
-- name: go-task/task@v3.53.1
-- name: duckdb/duckdb@v1.5.5
+- name: go-task/task@v3.54.0
+- name: duckdb/duckdb@v1.5.6
 #- name: aws/copilot-cli@v1.34.1   # もう使わないと思うのでコメントアウト
-- name: aws/aws-sam-cli@v1.166.2
+- name: aws/aws-sam-cli@v1.169.0
