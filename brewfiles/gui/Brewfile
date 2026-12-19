@@ -12,7 +12,9 @@ cask "raycast"
 cask "google-chrome"
 cask "firefox"
 cask "microsoft-edge"
-cask "arc"
+#cask "arc"
+cask "thebrowsercompany-dia"
+
 
 ## Development
 ###################
